@@ -4,21 +4,28 @@ plugins {
 }
 
 android {
-    namespace 'com.custom.keyboard'
+    namespace 'com.moon.keyboard'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.custom.keyboard"
+        applicationId 'com.moon.keyboard'
         minSdk 24
         targetSdk 34
         versionCode 1
-        versionName "1.0"
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
     }
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+
     kotlinOptions {
         jvmTarget = '17'
     }
